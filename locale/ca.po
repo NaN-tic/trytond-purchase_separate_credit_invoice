@@ -1,0 +1,7 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:party.party,purchase_separate_credit_invoice:"
+msgid "Separate Credit Invoice"
+msgstr "Factura d'abonament separada"
